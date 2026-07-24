@@ -1,1 +1,8 @@
+target/
+out.png
+*.png
+.idea/
+.vscode/
+**/*.rs.bk
+Cargo.lock
 /target
